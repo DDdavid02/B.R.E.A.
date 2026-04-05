@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.R.E.A. | Innovación Arquitectónica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="mainHeader">
+        <nav>
+            <div class="logo-container">
+                <img src="1A-removebg-preview.png" alt="Logo B.R.E.A.">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#logros">Logros</a></li>
+                <li><a href="#agendar" class="btn-nav">Agendar Cita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Innovación Arquitectónica</h1>
+            <p>"Tu idea, nuestro diseño"</p>
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <div class="card">
+            <h2>Misión</h2>
+            <p>Transformar sueños en espacios tangibles a través de diseños vanguardistas que priorizan la funcionalidad y la elegancia.</p>
+        </div>
+        <div class="card">
+            <h2>Visión</h2>
+            <p>Ser el referente líder en arquitectura innovadora, reconocidos por crear diseños que inspiran y perduran en el tiempo.</p>
+        </div>
+    </section>
+
+    <section id="logros" class="logros">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3 class="counter" data-target="150">0</h3>
+                <p>Proyectos Finalizados</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="25">0</h3>
+                <p>Premios de Diseño</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-sec">
+        <h2>Nuestra Transformación</h2>
+        <div class="video-box">
+            <video controls poster="logo.png">
+                <source src="ARQ.mp4" type="video/mp4">
+                Tu navegador no soporta el formato de video.
+            </video>
+        </div>
+    </section>
+
+    <section id="agendar" class="booking">
+        <div class="form-card">
+            <h2>Reserva tu Consulta</h2>
+            <form id="citaForm">
+                <div class="grid-form">
+                    <input type="text" id="nombre" placeholder="Nombre completo" required>
+                    <input type="email" id="email" placeholder="Correo electrónico" required>
+                    <input type="date" id="fecha" required>
+                    <input type="time" id="hora" required>
+                    <select id="lugar" class="full-width" required>
+                        <option value="" disabled selected>Lugar de encuentro</option>
+                        <option value="Estudio">Nuestro Estudio</option>
+                        <option value="Terreno">Visita a Terreno / Obra</option>
+                        <option value="Virtual">Reunión Virtual</option>
+                    </select>
+                    <button type="submit" class="btn-submit full-width">Confirmar Cita Ahora</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 B.R.E.A. Innovación Arquitectónica. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
